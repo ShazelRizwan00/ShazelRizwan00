@@ -2,8 +2,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero/terminal-hero-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero/terminal-hero-light.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero/terminal-hero.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero/terminal-hero.svg" />
     <img width="100%" src="./assets/hero/terminal-hero-light.svg" alt="SHAZEL RIZWAN — terminal boot screen" />
   </picture>
 </p>
