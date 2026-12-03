@@ -1,201 +1,242 @@
-<div align="center">
+# SHAZEL RIZWAN
 
-<img width="100%" src="./assets/hero/terminal-hero.svg" alt="SHAZEL.EXE — retro hacker workstation boot screen in red phosphor and amber" />
-
-<p>
-  <a href="https://www.shazel-rizwan.live/">PORTFOLIO</a> &nbsp; // &nbsp;
-  <a href="https://github.com/ShazelRizwan00">GITHUB</a> &nbsp; // &nbsp;
-  <a href="https://www.linkedin.com/in/shazel-rizwan/">LINKEDIN</a> &nbsp; // &nbsp;
-  <a href="mailto:shazelrizwan00@gmail.com">CONTACT</a>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero/terminal-hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero/terminal-hero-light.svg" />
+    <img width="100%" src="./assets/hero/terminal-hero-light.svg" alt="SHAZEL RIZWAN — terminal boot screen" />
+  </picture>
 </p>
 
-<sub><code>BOOT SEQUENCE COMPLETE // DEVELOPER PROFILE LOADED</code></sub>
+<p align="center">
+  <a href="https://www.shazel-rizwan.live/">PORTFOLIO</a> &nbsp;//&nbsp;
+  <a href="https://github.com/ShazelRizwan00">GITHUB</a> &nbsp;//&nbsp;
+  <a href="https://www.linkedin.com/in/shazel-rizwan/">LINKEDIN</a> &nbsp;//&nbsp;
+  <a href="mailto:shazelrizwan00@gmail.com">EMAIL</a>
+</p>
 
-</div>
+<p align="center"><code>SESSION OPEN // CS UNDERGRAD @ NUST // BUILDING IN PUBLIC</code></p>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/graphics/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/graphics/divider-light.svg" />
+  <img width="100%" src="./assets/graphics/divider-light.svg" alt="Section divider" />
+</picture>
 
 ## 01 // SYSTEM IDENTITY
 
-I'm **Shazel Rizwan**, a Computer Science student at **NUST, Pakistan**. I build software to turn ideas into working products, with interests spanning full-stack development, systems programming, security, and the fundamentals behind reliable software.
+I'm **Shazel Rizwan**, a Computer Science student at **NUST, Pakistan**. I like owning the whole stack of a problem — the interface, the backend, the data structures under it and the crypto that moves the file — because the fastest way to understand a system is to be responsible for every layer of it.
 
 ```text
-USER       shazel-rizwan
-ROLE       CS student / software developer
-BASE       NUST, Pakistan
-INTERESTS  Full-stack · Systems · Security · Core CS
-STATUS     LEARN  /  BUILD  /  DEBUG  /  REPEAT
+USER       shazel@nust
+ROLE       CS undergrad / software developer
+BASE       NUST · Pakistan
+STACK      React · TypeScript · Node · Java/Spring · C++ · Python
+FOCUS      systems programming · security · backend architecture
+MODE       learn() -> build() -> debug() -> repeat()
 ```
 
-<img width="100%" src="./assets/graphics/terminal-divider.svg" alt="Red terminal divider" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/graphics/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/graphics/divider-light.svg" />
+  <img width="100%" src="./assets/graphics/divider-light.svg" alt="Section divider" />
+</picture>
 
-## 02 // CURRENT OPERATIONS
+## 02 // SELECTED BUILDS
 
-```text
-[ ACTIVE ]  DiskScope       C++17 · Data structures · Desktop UI
-[ ACTIVE ]  SecureStream    Python · Applied cryptography · Networking
-[ LIVE   ]  CrewSpace       Team collaboration platform
-[ LIVE   ]  PitLane         Formula 1 data dashboard
-```
-
-Current focus: building stronger engineering fundamentals through practical work in systems programming, backend architecture, data structures, and secure software design.
-
-<img width="100%" src="./assets/graphics/terminal-divider.svg" alt="Red terminal divider" />
-
-## 03 // PROJECT DISPLAY WALL
-
-> Selected builds. Different problem spaces. Real engineering work.
+> Four builds, four different problem spaces. Every claim below is checkable in the source.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<sub><code>01 // LIVE APPLICATION</code></sub>
+### FORGE
 
-### CrewSpace
+<sub><code>01 // 3D CONFIGURATOR · LIVE</code></sub>
 
-A team collaboration platform designed to bring team workflows into one shared workspace.
+A studio-style configurator where a desktop PC is assembled, inspected and customised in a real-time WebGL viewport — nine part slots, and equipping a part swaps in its actual geometry.
 
-**Status:** Live application
+The model is the interesting part: a seeded catalogue with per-part compatibility rules, an inspector that explains every verdict, a Zustand store driving both, and tests that run headless over domain logic **and** 3D geometry.
 
-<a href="https://crewspace.runs-on.dev/">OPEN LIVE DEMO ↗</a>
+**Stack:** React · TypeScript · three.js · React Three Fiber · GSAP · Tailwind · Vitest
 
-</td>
-<td width="50%" valign="top">
-
-<a href="https://github.com/ShazelRizwan00/DiskScope"><img width="100%" src="https://img.shields.io/badge/DISKSCOPE-C%2B%2B17%20%2F%20SYSTEMS-FF5B5B?style=for-the-badge&labelColor=0A0A0C" alt="DiskScope C++17 systems project" /></a>
-
-### 02 — DiskScope
-
-A Windows disk-space analyzer built around a custom N-ary directory tree and max binary heap, with a desktop GUI and an algorithm visualizer.
-
-**Stack:** C++17 · Dear ImGui · CMake
-
-<a href="https://github.com/ShazelRizwan00/DiskScope">VIEW SOURCE ↗</a>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<a href="https://github.com/ShazelRizwan00/Secure-Stream"><img width="100%" src="https://img.shields.io/badge/SECURESTREAM-ENCRYPTION%20%2F%20NETWORKING-FFBF69?style=for-the-badge&labelColor=0A0A0C" alt="SecureStream encryption and networking project" /></a>
-
-### 03 — SecureStream
-
-A terminal-based large-file transfer tool using chunked AES-256-GCM encryption, Argon2id password-based key derivation, and TCP networking.
-
-**Stack:** Python · Cryptography · TCP
-
-<a href="https://github.com/ShazelRizwan00/Secure-Stream">VIEW SOURCE ↗</a>
+[LIVE ↗](https://3dsample-nine.vercel.app/) &nbsp;//&nbsp; [SOURCE ↗](https://github.com/ShazelRizwan00/FSample)
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://pit-lane-zeta.vercel.app/"><img width="100%" src="https://img.shields.io/badge/PITLANE-F1%20STATISTICS-FF5B5B?style=for-the-badge&labelColor=0A0A0C" alt="PitLane Formula 1 statistics project" /></a>
+### DiskScope
 
-### 04 — PitLane
+<sub><code>02 // SYSTEMS · C++17</code></sub>
 
-A Formula 1 analytics dashboard for season data, race schedules, results, and driver and constructor standings.
+A Windows disk-space analyzer: scan a drive, then rank every folder by inclusive size, with a desktop UI and a searchable Top-K table.
 
-**Stack:** React · TypeScript · Vite · Tailwind CSS
+Nothing interesting is delegated — an N-ary directory tree with post-order size aggregation and a max binary heap written from scratch (no STL heap algorithms), rounded off with a visualizer that replays recorded frames of the real heap operations instead of a decorative animation.
 
-<a href="https://pit-lane-zeta.vercel.app/">OPEN LIVE DEMO ↗</a> &nbsp; // &nbsp;
-<a href="https://github.com/ShazelRizwan00/PitLane">SOURCE ↗</a>
+**Stack:** C++17 · Dear ImGui · CMake · Worker-thread scanner
+
+[SOURCE ↗](https://github.com/ShazelRizwan00/DiskScope)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://www.shazel-rizwan.live/"><img width="100%" src="https://img.shields.io/badge/SHZL.DEV-PERSONAL%20PORTFOLIO-FFBF69?style=for-the-badge&labelColor=0A0A0C" alt="Personal portfolio project" /></a>
+### SecureStream
 
-### 05 — Personal Portfolio
+<sub><code>03 // APPLIED CRYPTO · MEASURED</code></sub>
 
-My own corner of the web for presenting projects, technical interests, and what I'm learning.
+End-to-end encryption for large files: chunk the file, encrypt each chunk with AES-256-GCM, derive the key from a password with Argon2id, then move the `.secure` container over plain TCP.
 
-**Stack:** React · Vite · Tailwind CSS
+It doesn't invent a cipher — it implements and measures known ones, and the repo ships the benchmark that justifies the design: peak RSS and encrypt throughput, chunked versus whole-file, median of three trials.
 
-<a href="https://www.shazel-rizwan.live/">VISIT PORTFOLIO ↗</a>
+**Stack:** Python · AES-256-GCM · Argon2id · TCP
+
+[SOURCE ↗](https://github.com/ShazelRizwan00/Secure-Stream)
 
 </td>
 <td width="50%" valign="top">
 
-<sub><code>06 // CONCEPT IN DEVELOPMENT</code></sub>
+### PitLane
 
-### Cricket Prediction League
+<sub><code>04 // DATA APP · LIVE</code></sub>
 
-A developing concept around cricket predictions, leagues, leaderboards, and match statistics.
+A 2026 Formula 1 dashboard: season progress, race calendar, classifications, and driver and constructor standings, with a client-side cache and no background polling.
 
-**Stage:** Concept / still developing  
-**Direction:** Sports data · Predictions · Full-stack
+Zero mock data is a hard rule here — when the upstream API fails you get a real error state and a retry, never invented numbers. Strict TypeScript across every API transform, and resilient error states instead of placeholder charts.
 
-<sub>No live demo claimed; scope and features are still evolving.</sub>
+**Stack:** React · TypeScript · Vite · Recharts · Tailwind
+
+[LIVE ↗](https://pit-lane-zeta.vercel.app/) &nbsp;//&nbsp; [SOURCE ↗](https://github.com/ShazelRizwan00/PitLane)
 
 </td>
 </tr>
 </table>
 
-<img width="100%" src="./assets/graphics/terminal-divider.svg" alt="Red terminal divider" />
+<p align="center">
+  <sub><code>ALSO LIVE RIGHT NOW</code></sub><br/>
+  **CrewSpace** — a team collaboration workspace for shared team workflows · <a href="https://crewspace.runs-on.dev/">LIVE DEMO ↗</a>
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/graphics/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/graphics/divider-light.svg" />
+  <img width="100%" src="./assets/graphics/divider-light.svg" alt="Section divider" />
+</picture>
+
+## 03 // ARCHIVE
+
+<details>
+<summary><b>INSPECT ARCHIVE</b> — five more public builds, plus one concept still taking shape</summary>
+
+<br />
+
+| Build | Stack | What it is |
+| :--- | :--- | :--- |
+| [Logistics-System](https://github.com/ShazelRizwan00/Logistics-System) | Java 21 · Spring Boot · Spring Security | Order, shipment and delivery lifecycle management with JWT auth and three roles (customer, delivery agent, admin), plus a built-in web frontend. |
+| [Murder-Mystery](https://github.com/ShazelRizwan00/Murder-Mystery) | C++ · Raylib | A deduction game with a real game loop: read every suspect's statement, then commit to a verdict. |
+| [Fractal-Design](https://github.com/ShazelRizwan00/Fractal-Design) | Python · Matplotlib | A Sierpiński triangle generated with the chaos game — a point repeatedly moving halfway toward a random vertex. |
+| [DSA-Lab](https://github.com/ShazelRizwan00/DSA-Lab) | C++ | Data-structures and algorithms lab work, committed exercise by exercise. |
+| [Next-Dash](https://github.com/ShazelRizwan00/Next-Dash) | Next.js · TypeScript | A Next.js App Router dashboard with SQL-backed invoices and customers. Source only — the deployment sits behind Vercel SSO, so there is no public demo to click. |
+| Cricket Prediction League | — | A concept still taking shape: leagues, leaderboards, match data. No demo claimed while the scope is unsettled. |
+
+</details>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/graphics/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/graphics/divider-light.svg" />
+  <img width="100%" src="./assets/graphics/divider-light.svg" alt="Section divider" />
+</picture>
 
 ## 04 // SOFTWARE INVENTORY
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=js,ts,react,nodejs,express,java,spring,cpp,python,html,css,tailwind,postgres,mysql,supabase,git,github,docker,vscode&theme=dark&perline=9" alt="Technologies and tools: JavaScript, TypeScript, React, Node.js, Express, Java, Spring Boot, C++, Python, HTML, CSS, Tailwind CSS, PostgreSQL, MySQL, Supabase, Git, GitHub, Docker, and VS Code" />
+<img src="https://skillicons.dev/icons?i=js,ts,react,nodejs,express,java,spring,cpp,python,html,css,tailwind,postgres,mysql,supabase,git,github,docker,vscode&theme=dark&perline=10" alt="Technologies and tools: JavaScript, TypeScript, React, Node.js, Express, Java, Spring, C++, Python, HTML, CSS, Tailwind CSS, PostgreSQL, MySQL, Supabase, Git, GitHub, Docker and VS Code" />
 
 </div>
 
 ```text
-[ FRONTEND ]   React · JavaScript · TypeScript · Tailwind CSS
-[ BACKEND  ]   Node.js · Express · Java · Spring Boot
-[ SYSTEMS  ]   C++ · Data structures · Algorithms
-[ SECURITY ]   AES-256-GCM · Argon2id · Applied cryptography
+[ FRONTEND ]   React · TypeScript · Tailwind CSS · Vite
+[ BACKEND  ]   Node.js · Express · Java · Spring Boot · Spring Security / JWT
+[ SYSTEMS  ]   C++17 · Custom data structures · Algorithms · Threading
+[ SECURITY ]   AES-256-GCM · Argon2id · Applied cryptography · Auth flows
 [ DATA     ]   PostgreSQL · MySQL · Supabase
-[ TOOLS    ]   Git · GitHub · Docker · VS Code
+[ TOOLS    ]   Git · GitHub · Docker · VS Code · CMake
 ```
 
-<img width="100%" src="./assets/graphics/terminal-divider.svg" alt="Red terminal divider" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/graphics/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/graphics/divider-light.svg" />
+  <img width="100%" src="./assets/graphics/divider-light.svg" alt="Section divider" />
+</picture>
 
 ## 05 // ENGINEERING PRINCIPLES
 
 ```text
-01. Understand the problem before choosing the abstraction.
-02. Prefer simple, maintainable solutions over unnecessary complexity.
-03. Measure performance instead of assuming bottlenecks.
-04. Treat security and failure handling as engineering requirements.
-05. Keep strengthening the fundamentals behind the tools.
+01.  Understand the problem before choosing the abstraction.
+02.  Prefer simple and maintainable over clever and fragile.
+03.  Measure the bottleneck instead of guessing at it.
+04.  Treat security and failure handling as requirements, not extras.
+05.  Keep sharpening the fundamentals the tools sit on.
 ```
 
-<img width="100%" src="./assets/graphics/terminal-divider.svg" alt="Red terminal divider" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/graphics/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/graphics/divider-light.svg" />
+  <img width="100%" src="./assets/graphics/divider-light.svg" alt="Section divider" />
+</picture>
 
 ## 06 // ACTIVITY MONITOR
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ShazelRizwan00&show_icons=true&hide_border=true&bg_color=0A0A0C&title_color=FF5B5B&icon_color=FFBF69&text_color=C9D1D9&ring_color=FF5B5B" alt="GitHub repository and contribution statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShazelRizwan00&layout=compact&langs_count=6&hide_border=true&bg_color=0A0A0C&title_color=FF5B5B&text_color=C9D1D9" alt="Most-used languages in public repositories" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=ShazelRizwan00&hide_border=true&background=0A0A0C&border=2A1010&stroke=2A1010&ring=FF5B5B&fire=FFBF69&currStreakNum=C9D1D9&currStreakLabel=FFBF69&sideNums=C9D1D9&sideLabels=FFBF69&dates=6E6E76" />
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=ShazelRizwan00&hide_border=true&background=F7F3EC&border=E0D5C2&stroke=E0D5C2&ring=C2321A&fire=A8681B&currStreakNum=1B1712&currStreakLabel=A8681B&sideNums=1B1712&sideLabels=A8681B&dates=7A7264" />
+  <img height="165" src="https://streak-stats.demolab.com?user=ShazelRizwan00&hide_border=true" alt="Contribution streak: current streak, longest streak and total contributions" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ShazelRizwan00&bg_color=0A0A0C&title_color=FF5B5B&text_color=C9D1D9&icon_color=FFBF69&border_color=2A1010" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ShazelRizwan00&bg_color=F7F3EC&title_color=C2321A&text_color=1B1712&icon_color=A8681B&border_color=E0D5C2" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ShazelRizwan00" alt="Share of public repositories by primary language" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ShazelRizwan00&bg_color=0A0A0C&title_color=FF5B5B&text_color=C9D1D9&icon_color=FFBF69&border_color=2A1010" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ShazelRizwan00&bg_color=F7F3EC&title_color=C2321A&text_color=1B1712&icon_color=A8681B&border_color=E0D5C2" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ShazelRizwan00" alt="Public repositories, stars, commits and contributions over the last year" />
+</picture>
 
 </div>
 
-<sub>Language breakdowns reflect code in public repositories; they are not a measure of skill or proficiency.</sub>
+<sub>Language shares count code in public repositories only. They say what I have been writing lately, not how well I write it.</sub>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/graphics/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/graphics/divider-light.svg" />
+  <img width="100%" src="./assets/graphics/divider-light.svg" alt="Section divider" />
+</picture>
 
 <div align="center">
 
-<img width="72%" src="./assets/graphics/workstation.svg" alt="Retro terminal workstation illustration" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/graphics/workstation-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/graphics/workstation-light.svg" />
+  <img width="72%" src="./assets/graphics/workstation-light.svg" alt="A retro workstation: a monitor running a terminal with lines typing themselves in, a keyboard, a steaming coffee mug and a desk lamp" />
+</picture>
 
 ### SESSION ACTIVE // MORE BUILDS IN PROGRESS
 
 `learn(); build(); debug(); repeat();`
 
-<a href="https://www.shazel-rizwan.live/">PORTFOLIO ↗</a> &nbsp; // &nbsp;
-<a href="https://github.com/ShazelRizwan00">GITHUB ↗</a> &nbsp; // &nbsp;
-<a href="https://www.linkedin.com/in/shazel-rizwan/">LINKEDIN ↗</a> &nbsp; // &nbsp;
+<a href="https://www.shazel-rizwan.live/">PORTFOLIO ↗</a> &nbsp;//&nbsp;
+<a href="https://github.com/ShazelRizwan00">GITHUB ↗</a> &nbsp;//&nbsp;
+<a href="https://www.linkedin.com/in/shazel-rizwan/">LINKEDIN ↗</a> &nbsp;//&nbsp;
 <a href="mailto:shazelrizwan00@gmail.com">EMAIL ↗</a>
 
-<br/><br/>
+<br /><br />
 
-<img src="https://komarev.com/ghpvc/?username=ShazelRizwan00&color=FF5B5B&style=flat-square&label=TERMINAL+VISITS" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=ShazelRizwan00&color=FF5B5B&style=flat-square&label=TERMINAL+VISITS" alt="Profile view counter" />
 
 </div>
